@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Sokoban</id>
+    <version>1.0.0</version>
+    <authors>Sokoban</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="MonoGame.Content.Builder.Task" version="3.8.4.1" exclude="Build,Analyzers" />
+        <dependency id="MonoGame.Framework.DesktopGL" version="3.8.4.1" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+    <contentFiles>
+      <files include="any/net8.0/Content/bin/DesktopGL/Content/box.xnb" buildAction="Content" />
+      <files include="any/net8.0/Content/bin/DesktopGL/Content/floor.xnb" buildAction="Content" />
+      <files include="any/net8.0/Content/bin/DesktopGL/Content/goal.xnb" buildAction="Content" />
+      <files include="any/net8.0/Content/bin/DesktopGL/Content/player.xnb" buildAction="Content" />
+      <files include="any/net8.0/Content/bin/DesktopGL/Content/sand texture background.xnb" buildAction="Content" />
+      <files include="any/net8.0/Content/bin/DesktopGL/Content/UIFont.xnb" buildAction="Content" />
+      <files include="any/net8.0/Content/bin/DesktopGL/Content/wall.xnb" buildAction="Content" />
+    </contentFiles>
+  </metadata>
+  <files>
+    <file src="C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\bin\Debug\net8.0\Sokoban.runtimeconfig.json" target="lib\net8.0\Sokoban.runtimeconfig.json" />
+    <file src="C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\bin\Debug\net8.0\Sokoban.dll" target="lib\net8.0\Sokoban.dll" />
+    <file src="C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\Content\bin\DesktopGL\Content\box.xnb" target="content\Content\bin\DesktopGL\Content\box.xnb" />
+    <file src="C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\Content\bin\DesktopGL\Content\box.xnb" target="contentFiles\any\net8.0\Content\bin\DesktopGL\Content\box.xnb" />
+    <file src="C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\Content\bin\DesktopGL\Content\floor.xnb" target="content\Content\bin\DesktopGL\Content\floor.xnb" />
+    <file src="C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\Content\bin\DesktopGL\Content\floor.xnb" target="contentFiles\any\net8.0\Content\bin\DesktopGL\Content\floor.xnb" />
+    <file src="C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\Content\bin\DesktopGL\Content\goal.xnb" target="content\Content\bin\DesktopGL\Content\goal.xnb" />
+    <file src="C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\Content\bin\DesktopGL\Content\goal.xnb" target="contentFiles\any\net8.0\Content\bin\DesktopGL\Content\goal.xnb" />
+    <file src="C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\Content\bin\DesktopGL\Content\player.xnb" target="content\Content\bin\DesktopGL\Content\player.xnb" />
+    <file src="C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\Content\bin\DesktopGL\Content\player.xnb" target="contentFiles\any\net8.0\Content\bin\DesktopGL\Content\player.xnb" />
+    <file src="C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\Content\bin\DesktopGL\Content\sand texture background.xnb" target="content\Content\bin\DesktopGL\Content\sand texture background.xnb" />
+    <file src="C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\Content\bin\DesktopGL\Content\sand texture background.xnb" target="contentFiles\any\net8.0\Content\bin\DesktopGL\Content\sand texture background.xnb" />
+    <file src="C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\Content\bin\DesktopGL\Content\UIFont.xnb" target="content\Content\bin\DesktopGL\Content\UIFont.xnb" />
+    <file src="C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\Content\bin\DesktopGL\Content\UIFont.xnb" target="contentFiles\any\net8.0\Content\bin\DesktopGL\Content\UIFont.xnb" />
+    <file src="C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\Content\bin\DesktopGL\Content\wall.xnb" target="content\Content\bin\DesktopGL\Content\wall.xnb" />
+    <file src="C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\Content\bin\DesktopGL\Content\wall.xnb" target="contentFiles\any\net8.0\Content\bin\DesktopGL\Content\wall.xnb" />
+  </files>
+</package>

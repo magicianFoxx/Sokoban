@@ -1,0 +1,8 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"C:/Users/Krutk/Desktop/Sokoban/Sokoban/Sokoban/Content/box.png","C:/Users/Krutk/Desktop/Sokoban/Sokoban/Sokoban/Content/bin/DesktopGL/box.xnb","TextureProcessor","Texture2DContent",2417,16469,0,0793831
+"C:/Users/Krutk/Desktop/Sokoban/Sokoban/Sokoban/Content/floor.png","C:/Users/Krutk/Desktop/Sokoban/Sokoban/Sokoban/Content/bin/DesktopGL/floor.xnb","TextureProcessor","Texture2DContent",2023,16469,0,0048349
+"C:/Users/Krutk/Desktop/Sokoban/Sokoban/Sokoban/Content/goal.png","C:/Users/Krutk/Desktop/Sokoban/Sokoban/Sokoban/Content/bin/DesktopGL/goal.xnb","TextureProcessor","Texture2DContent",1159,16469,0,0051459
+"C:/Users/Krutk/Desktop/Sokoban/Sokoban/Sokoban/Content/player.png","C:/Users/Krutk/Desktop/Sokoban/Sokoban/Sokoban/Content/bin/DesktopGL/player.xnb","TextureProcessor","Texture2DContent",3564,16469,0,0027075
+"C:/Users/Krutk/Desktop/Sokoban/Sokoban/Sokoban/Content/sand texture background.jpg","C:/Users/Krutk/Desktop/Sokoban/Sokoban/Sokoban/Content/bin/DesktopGL/sand texture background.xnb","TextureProcessor","Texture2DContent",109575,1044253,0,028847
+"C:/Users/Krutk/Desktop/Sokoban/Sokoban/Sokoban/Content/UIFont.spritefont","C:/Users/Krutk/Desktop/Sokoban/Sokoban/Sokoban/Content/bin/DesktopGL/UIFont.xnb","LocalizedFontProcessor","SpriteFontContent",2498,21529,0,0566076
+"C:/Users/Krutk/Desktop/Sokoban/Sokoban/Sokoban/Content/wall.png","C:/Users/Krutk/Desktop/Sokoban/Sokoban/Sokoban/Content/bin/DesktopGL/wall.xnb","TextureProcessor","Texture2DContent",1172,16469,0,0020676
