@@ -12,6 +12,7 @@ namespace Sokoban
         LevelSelectMain,
         LevelSelectCustom,
         Play,
+        Statistics,
         Edit
     }
 }

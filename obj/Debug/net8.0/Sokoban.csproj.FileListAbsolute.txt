@@ -38,3 +38,4 @@ C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\bin\Debug\net8.0\Content\goal.xnb
 C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\bin\Debug\net8.0\Content\player.xnb
 C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\bin\Debug\net8.0\Content\wall.xnb
 C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\bin\Debug\net8.0\Content\UIFont.xnb
+C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\obj\Debug\net8.0\Sokoban.sourcelink.json

@@ -8,6 +8,6 @@ namespace Sokoban
 {
     public class ProgressData
     {
-        public HashSet<string> completedLevels { get; set; } = new();
+        public Dictionary<string, LevelStats> levels { get; set; } = new();
     }
 }

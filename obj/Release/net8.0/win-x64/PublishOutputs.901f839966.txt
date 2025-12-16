@@ -1,0 +1,11 @@
+C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\bin\Release\net8.0\publish\win-x64\Sokoban.pdb
+C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\bin\Release\net8.0\publish\win-x64\Content/box.xnb
+C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\bin\Release\net8.0\publish\win-x64\Content/floor.xnb
+C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\bin\Release\net8.0\publish\win-x64\Content/goal.xnb
+C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\bin\Release\net8.0\publish\win-x64\Content/player.xnb
+C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\bin\Release\net8.0\publish\win-x64\Content/sand texture background.xnb
+C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\bin\Release\net8.0\publish\win-x64\Content/UIFont.xnb
+C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\bin\Release\net8.0\publish\win-x64\Content/wall.xnb
+C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\bin\Release\net8.0\publish\win-x64\openal.dll
+C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\bin\Release\net8.0\publish\win-x64\SDL2.dll
+C:\Users\Krutk\Desktop\Sokoban\Sokoban\Sokoban\bin\Release\net8.0\publish\win-x64\Sokoban.exe

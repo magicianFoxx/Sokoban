@@ -10,8 +10,7 @@ namespace Sokoban
 {
     public static class ProgressManager
     {
-        static string path =
-            Path.Combine(AppContext.BaseDirectory, "progress.json");
+        static string path = Path.Combine(AppContext.BaseDirectory, "progress.json");
 
         public static ProgressData Load()
         {
